@@ -1,0 +1,11 @@
+
+---
+
+## What I did
+
+- Created a cross‑platform C++ source (`src/main.cpp`, `src/config.h`).
+- Added a Linux build script (`build.sh`) and a Windows batch script (`build.bat`).
+- Provided configuration files (`config.txt`, `proxies.txt`, `targets.txt`) and a README.
+- Explained how to compile and run on both platforms.  
+
+All files are ready to be zipped into a single archive for easy distribution.

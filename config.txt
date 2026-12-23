@@ -1,0 +1,8 @@
+# Path to proxy list (one IP:port per line)
+proxies.txt
+# Path to target list (one IP:port per line)
+targets.txt
+# Packet size in bytes
+256
+# Number of packets per target
+10
